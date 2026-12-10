@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shitanshu Shekhar Padhi | B.Tech CSE Student &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Shitanshu Shekhar Padhi, a B.Tech Computer Science student at Lovely Professional University building React, Node.js and data-structure-driven projects, with hands-on AWS experience.">
+  <meta name="author" content="Shitanshu Shekhar Padhi">
+  <meta name="theme-color" content="#0F6E8C">
+  <link rel="canonical" href="https://rockshitanshu.github.io/personal-portfolio-website/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shitanshu Shekhar Padhi | Full-Stack Developer Portfolio">
+  <meta property="og:description" content="B.Tech CSE student building React, Node.js and data-structure-driven projects. See projects, skills and certifications.">
+  <meta property="og:url" content="https://rockshitanshu.github.io/personal-portfolio-website/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Set theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shitanshu Shekhar Padhi",
+    "jobTitle": "Computer Science Student and Full-Stack Developer",
+    "email": "mailto:padhi02shitanshu@gmail.com",
+    "url": "https://rockshitanshu.github.io/personal-portfolio-website/",
+    "sameAs": [
+      "https://github.com/rockshitanshu",
+      "https://www.linkedin.com/in/shitanshu-padhi"
+    ],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Shitanshu Padhi, home">Shitanshu Padhi</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle dark / light mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">B.Tech Computer Science and Engineering, Lovely Professional University</p>
+          <h1 id="hero-title">Shitanshu Shekhar Padhi</h1>
+          <p class="hero-lead">I build full-stack web apps and the data structures underneath them. My latest project is an autocomplete engine built on a hand-written Trie.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/Shitanshu_Padhi_Resume.pdf" download>Download resume</a>
+            <a class="btn btn-ghost" href="#projects">See my projects</a>
+          </div>
+          <ul class="social-row" aria-label="Profiles">
+            <li><a href="https://github.com/rockshitanshu" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/shitanshu-padhi" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:padhi02shitanshu@gmail.com">Email</a></li>
+          </ul>
+        </div>
+
+        <!-- Working Trie demo: the same idea as the Autocomplete Engine project -->
+        <div class="demo" role="region" aria-labelledby="demo-title">
+          <h2 class="demo-title" id="demo-title">Try the Trie</h2>
+          <p class="demo-help" id="demo-help">Type a prefix. These suggestions come from a Trie running in your browser, ranked by word frequency.</p>
+          <label class="sr-only" for="trieInput">Type a prefix, for example "rea"</label>
+          <input id="trieInput" class="demo-input" type="text" autocomplete="off" spellcheck="false" placeholder="Try &quot;rea&quot;, &quot;nod&quot; or &quot;aw&quot;" aria-describedby="demo-help" aria-controls="trieResults">
+          <ul class="demo-results" id="trieResults" aria-live="polite"></ul>
+          <p class="demo-meta" id="trieMeta"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 id="about-title">About me</h2>
+        <p>I'm a Computer Science and Engineering student at Lovely Professional University in Punjab, India. I finished a Diploma in CSE with a CGPA of 8.45 and a place on the university's Honor Roll, and I'm now in the B.Tech program.</p>
+        <p>I like the part of software where an idea has to survive real constraints: a search that must stay fast as the dictionary grows, a layout that must hold up on a phone, a cloud service that must be set up securely. My recent work covers a React and Node.js autocomplete engine, a responsive portfolio, and an NLP chatbot, alongside AWS Academy coursework in cloud architecture.</p>
+        <p>I'm looking for internship and entry-level roles in software development, where I can keep building and learn from a team.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title">Technical skills</h2>
+        <dl class="skills">
+          <div class="skill-row"><dt>Languages</dt><dd><ul class="chips"><li>Java</li><li>Python</li><li>C</li><li>C++</li></ul></dd></div>
+          <div class="skill-row"><dt>Web</dt><dd><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></dd></div>
+          <div class="skill-row"><dt>Frameworks and libraries</dt><dd><ul class="chips"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>Tailwind CSS</li><li>Vite</li></ul></dd></div>
+          <div class="skill-row"><dt>Database</dt><dd><ul class="chips"><li>MySQL</li></ul></dd></div>
+          <div class="skill-row"><dt>Cloud</dt><dd><ul class="chips"><li>AWS (hands-on labs)</li><li>IAM</li><li>EC2</li><li>S3</li><li>Virtualization</li><li>Cloud microservices</li><li>Cloud architecture</li></ul></dd></div>
+          <div class="skill-row"><dt>Tools</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Eclipse</li><li>LeetCode</li></ul></dd></div>
+          <div class="skill-row"><dt>CS fundamentals</dt><dd><ul class="chips"><li>Data structures and algorithms</li><li>OOP</li><li>DBMS</li><li>Operating systems</li><li>Computer networks</li><li>Software engineering</li></ul></dd></div>
+          <div class="skill-row"><dt>Working style</dt><dd><ul class="chips"><li>Problem-solving</li><li>Collaboration</li><li>Communication</li><li>Critical thinking</li></ul></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container narrow">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="tl-date">Aug 2025 to present</p>
+            <h3>Bachelor of Technology, Computer Science and Engineering</h3>
+            <p class="tl-place">Lovely Professional University, Punjab, India</p>
+          </li>
+          <li>
+            <p class="tl-date">Aug 2022 to Jun 2025</p>
+            <h3>Diploma in Computer Science and Engineering</h3>
+            <p class="tl-place">Lovely Professional University, Punjab, India. CGPA 8.45</p>
+          </li>
+          <li>
+            <p class="tl-date">Mar 2016 to Apr 2017</p>
+            <h3>Matriculation</h3>
+            <p class="tl-place">Army Public School, Jalandhar Cantt, Punjab, India. CGPA 8.6</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Autocomplete Engine</h3>
+            <p class="project-date">Jun 2026 to Jul 2026</p>
+          </div>
+          <ul class="project-points">
+            <li>Built a custom Trie (prefix tree) so prefix searches take O(L) time, independent of dictionary size.</li>
+            <li>Ranked Top-K suggestions with a min-heap, using word frequency and recency decay.</li>
+            <li>Shipped a React.js and Vite frontend with a Node.js and Express API covering search, history, favorites, analytics, and admin tools for dictionary import and export.</li>
+          </ul>
+          <ul class="chips"><li>React.js</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li><li>Express.js</li><li>Trie</li><li>Min-heap</li></ul>
+          <a class="project-link" href="https://github.com/rockshitanshu" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Portfolio Website</h3>
+            <p class="project-date">Jan 2026 to Mar 2026</p>
+          </div>
+          <ul class="project-points">
+            <li>Built a responsive personal portfolio in plain HTML, CSS and JavaScript, with no framework or build step.</li>
+            <li>Designed layouts that hold up across phones, tablets and desktops, with dark and light themes.</li>
+            <li>Tuned page load with self-contained assets, deferred scripts and font preconnects.</li>
+          </ul>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="project-link" href="https://github.com/rockshitanshu/personal-portfolio-website" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>AI-Powered NLP Chatbot</h3>
+            <p class="project-date">Feb 2025 to Apr 2025</p>
+          </div>
+          <ul class="project-points">
+            <li>Built a chatbot that classifies user intent with Natural Language Processing and answers from matching intents.</li>
+            <li>Added intent recognition and response selection logic for handling user queries.</li>
+            <li>Trained the model on custom datasets with text preprocessing to improve accuracy.</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>NLP</li></ul>
+          <a class="project-link" href="https://github.com/rockshitanshu/ai-powered-nlp-chatbot" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications" aria-labelledby="cert-title">
+      <div class="container narrow">
+        <h2 id="cert-title">Certifications</h2>
+        <ul class="plain-list">
+          <li><strong>Basics of DSA</strong> (Grade: A), LPU Centre for Professional Enhancement</li>
+          <li><strong>AWS Academy Graduate: Cloud Foundations</strong>, AWS Academy</li>
+          <li><strong>AWS Academy Graduate: Cloud Architecture</strong>, AWS Academy</li>
+          <li><strong>Introduction to Generative AI Studio</strong>, Google Cloud (via Simplilearn)</li>
+          <li><strong>Getting Started with AWS</strong>, Simplilearn</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements" aria-labelledby="ach-title">
+      <div class="container narrow">
+        <h2 id="ach-title">Achievements</h2>
+        <ul class="plain-list">
+          <li>Placed on LPU's Honor Roll for academic performance during the Diploma (CSE) program.</li>
+          <li>Solved 40+ coding problems across LeetCode and GeeksforGeeks.</li>
+          <li>Attended and took part in the AI Summit hosted by Coding Blocks, LPU, on 25 to 26 April 2023.</li>
+          <li>Donated blood at a camp held at LPU, recognised by Punjab Institute of Medical Sciences and Hindustan Welfare Blood Donors Club (March 2024).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title">Contact me</h2>
+        <p>The quickest way to reach me is email. The form below opens your email app with the message already filled in, so nothing is sent until you press send there.</p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">Your name</label>
+            <input id="cName" name="name" type="text" autocomplete="name" required maxlength="80">
+            <p class="error" id="cNameErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="cEmail">Your email</label>
+            <input id="cEmail" name="email" type="email" autocomplete="email" required maxlength="120">
+            <p class="error" id="cEmailErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" name="message" rows="5" required maxlength="1500"></textarea>
+            <p class="error" id="cMsgErr" role="alert"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Open in email app</button>
+        </form>
+
+        <ul class="contact-direct">
+          <li>Email: <a href="mailto:padhi02shitanshu@gmail.com">padhi02shitanshu@gmail.com</a></li>
+          <li>Phone: <a href="tel:+918360546746">+91 83605 46746</a></li>
+          <li>GitHub: <a href="https://github.com/rockshitanshu" target="_blank" rel="noopener noreferrer">github.com/rockshitanshu</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/shitanshu-padhi" target="_blank" rel="noopener noreferrer">linkedin.com/in/shitanshu-padhi</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Shitanshu Shekhar Padhi. Built with plain HTML, CSS and JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
